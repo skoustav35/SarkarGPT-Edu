@@ -1,0 +1,6 @@
+PyQt6
+requests
+deep-translator
+reportlab
+openai
+Pillow
